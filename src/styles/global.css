@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-color: rgba(0, 0, 0, 0.911);
+  --font-color: rgb(240, 240, 240);
+  --link: rgb(114, 114, 251);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--font-color);
+}

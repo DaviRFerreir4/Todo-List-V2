@@ -1,5 +1,11 @@
-import { createApp } from 'vue'
-import App from './App.vue'
+import { createApp } from "vue";
+import App from "./App.vue";
+import { createPinia } from "pinia";
+import "./styles/global.css";
+import "./styles/utility.css";
+import { router } from "./router/router";
 
-const app = createApp(App)
-app.mount('#app')
+const app = createApp(App);
+app.use(createPinia());
+app.use(router);
+app.mount("#app");

@@ -1,11 +1,23 @@
-<script setup></script>
-
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <div class="container">
+    <HeaderApp></HeaderApp>
+    <TodoNavbar></TodoNavbar>
+    <router-view></router-view>
+  </div>
 </template>
 
-<style scoped></style>
+<script setup>
+import HeaderApp from "./components/HeaderApp.vue";
+import TodoNavbar from "./components/TodoNavbar.vue";
+</script>
+
+<style scoped>
+.container {
+  width: 30rem;
+  margin-inline: auto;
+  display: grid;
+  gap: 1.5rem;
+  justify-items: center;
+  margin-top: 3rem;
+}
+</style>
