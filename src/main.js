@@ -6,6 +6,6 @@ import "./styles/utility.css";
 import { router } from "./router/router";
 
 const app = createApp(App);
-app.use(createPinia());
 app.use(router);
+app.use(createPinia());
 app.mount("#app");

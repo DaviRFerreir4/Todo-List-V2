@@ -1,14 +1,12 @@
 <template>
   <div class="container">
     <HeaderApp></HeaderApp>
-    <TodoNavbar></TodoNavbar>
     <router-view></router-view>
   </div>
 </template>
 
 <script setup>
 import HeaderApp from "./components/HeaderApp.vue";
-import TodoNavbar from "./components/TodoNavbar.vue";
 </script>
 
 <style scoped>

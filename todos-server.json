@@ -1,19 +1,59 @@
 {
+  "users": [
+    {
+      "id": 1,
+      "login": "e5001018",
+      "username": {
+        "name": "Davi",
+        "surname": "Ferreira"
+      },
+      "password": "drowssap"
+    },
+    {
+      "id": 2,
+      "login": "e4805018",
+      "username": {
+        "name": "Levi",
+        "surname": "Intchama"
+      },
+      "password": "password"
+    }
+  ],
   "todos": [
     {
-      "id": "1756223942515",
-      "todoText": "Teste 2",
+      "id": "1756303196170",
+      "todoUserId": 2,
+      "todoText": "Estudar JS",
+      "todoType": "studies",
       "isChecked": false
     },
     {
-      "id": "1756223949755",
-      "todoText": "Teste 5",
+      "id": "1756313146710",
+      "todoUserId": 1,
+      "todoText": "Tocar guitarra",
+      "todoType": "hobbies",
       "isChecked": false
     },
     {
-      "id": "1756224002323",
-      "todoText": "Teste 1",
-      "isChecked": true
+      "id": "1756313153205",
+      "todoUserId": 1,
+      "todoText": "Andar de skate",
+      "todoType": "hobbies",
+      "isChecked": false
+    },
+    {
+      "id": "1756313167566",
+      "todoUserId": 1,
+      "todoText": "Concluir todo list",
+      "todoType": "tasks",
+      "isChecked": false
+    },
+    {
+      "id": "1756313178326",
+      "todoUserId": 1,
+      "todoText": "Estudar node",
+      "todoType": "studies",
+      "isChecked": false
     }
   ]
 }
