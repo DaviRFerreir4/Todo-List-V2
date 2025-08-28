@@ -12,7 +12,9 @@
 
     <button>Login</button>
   </form>
-  <div v-else>Você já está logado. Gostaria de deslogar?</div>
+  <p v-else-if="authStore.isLoggedIn" class="already-logged-in">
+    Você já está logado. Navegue pelo site ou deslogue para encerrar sua sessão
+  </p>
 </template>
 
 <script setup>
@@ -30,7 +32,7 @@ async function login() {
   if (user.value === "" || password.value === "") {
     return alert("Indique o usuário e a senha antes de realizar o login");
   }
-  const data = await authStore.getUser(user, password);
+  const data = await authStore.getUser();
   if (data) {
     const [userDb] = data.filter(
       (userObj) => userObj.login === user.value && userObj.password === password.value
@@ -58,5 +60,12 @@ button {
   margin-top: 0.5rem;
   font-size: 1rem;
   padding-block: 0.25rem;
+}
+
+.already-logged-in {
+  margin-top: 2rem;
+  width: 70%;
+  line-height: 140%;
+  text-align: center;
 }
 </style>

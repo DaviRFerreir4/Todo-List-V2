@@ -1,7 +1,7 @@
 {
   "users": [
     {
-      "id": 1,
+      "id": "1",
       "login": "e5001018",
       "username": {
         "name": "Davi",
@@ -10,7 +10,7 @@
       "password": "drowssap"
     },
     {
-      "id": 2,
+      "id": "2",
       "login": "e4805018",
       "username": {
         "name": "Levi",
@@ -21,38 +21,66 @@
   ],
   "todos": [
     {
-      "id": "1756303196170",
-      "todoUserId": 2,
-      "todoText": "Estudar JS",
-      "todoType": "studies",
-      "isChecked": false
-    },
-    {
       "id": "1756313146710",
-      "todoUserId": 1,
+      "todoUserId": "1",
       "todoText": "Tocar guitarra",
       "todoType": "hobbies",
       "isChecked": false
     },
     {
       "id": "1756313153205",
-      "todoUserId": 1,
+      "todoUserId": "1",
       "todoText": "Andar de skate",
       "todoType": "hobbies",
       "isChecked": false
     },
     {
       "id": "1756313167566",
-      "todoUserId": 1,
+      "todoUserId": "1",
       "todoText": "Concluir todo list",
       "todoType": "tasks",
       "isChecked": false
     },
     {
       "id": "1756313178326",
-      "todoUserId": 1,
+      "todoUserId": "1",
       "todoText": "Estudar node",
       "todoType": "studies",
+      "isChecked": false
+    },
+    {
+      "id": "1756384033064",
+      "todoUserId": "2",
+      "todoText": "Gerenciar projetos",
+      "todoType": "tasks",
+      "isChecked": false
+    },
+    {
+      "id": "1756384065896",
+      "todoUserId": "2",
+      "todoText": "Reunião as 14:00",
+      "todoType": "tasks",
+      "isChecked": false
+    },
+    {
+      "id": "1756384077840",
+      "todoUserId": "2",
+      "todoText": "Passear com a família",
+      "todoType": "hobbies",
+      "isChecked": false
+    },
+    {
+      "id": "1756384094498",
+      "todoUserId": "2",
+      "todoText": "Perguntar ao GPT sobre o chatbot",
+      "todoType": "studies",
+      "isChecked": false
+    },
+    {
+      "id": "1756384144771",
+      "todoUserId": "2",
+      "todoText": "Passar tarefas pro Davi",
+      "todoType": "tasks",
       "isChecked": false
     }
   ]
