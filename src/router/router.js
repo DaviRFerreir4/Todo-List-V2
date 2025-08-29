@@ -43,7 +43,10 @@ export const router = createRouter({
 
 router.beforeEach(async (to) => {
   const authStore = useAuthStore();
-  if (authStore.isLoggedIn || localStorage.getItem("is_logged_in")) {
+  if (
+    authStore.isLoggedIn ||
+    (localStorage.getItem("is_logged_in") && localStorage.getItem("user_id"))
+  ) {
     const data = await authStore.getUser();
     if (data) {
       const [userDb] = data.filter((userObj) => userObj.id === localStorage.getItem("user_id"));
@@ -52,8 +55,10 @@ router.beforeEach(async (to) => {
       authStore.login();
     }
   } else if (to.name === "login" || to.name === "no-access") {
+    authStore.logout();
     return true;
   } else {
+    authStore.logout();
     return { name: "no-access" };
   }
 });
