@@ -9,14 +9,26 @@
 <script setup>
 import { useAuthStore } from "@/stores/authStore";
 import { useRouter } from "vue-router";
+import { useIdle } from "@vueuse/core";
+import { watch } from "vue";
 
 const authStore = useAuthStore();
 const router = useRouter();
+const { idle } = useIdle(1 * 60 * 1000); // 1 min
 
 function logoutUser() {
   authStore.logout();
   router.push({ name: "login" });
 }
+
+watch(idle, () => {
+  if (idle) {
+    logoutUser();
+    alert(
+      "O aplicativo permaneceu fora de uso por muito tempo e você foi deslogado automaticamente."
+    );
+  }
+});
 </script>
 
 <style scoped>
