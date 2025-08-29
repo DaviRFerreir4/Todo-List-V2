@@ -46,8 +46,12 @@ const getFullfiledTasks = computed(() => {
 async function clearCompleted() {
   const deletedTodos = [];
   if (
-    todoStore.todoList.filter((todo) => todo.isChecked && todo.todoUserId === authStore.user.id)
-      .length === 0
+    todoStore.todoList.filter(
+      (todo) =>
+        todo.isChecked &&
+        todo.todoUserId === authStore.user.id &&
+        (props.todoType === "all" ? true : todo.todoType === props.todoType)
+    ).length === 0
   ) {
     return alert("Não existem todos completados para serem deletados");
   }
@@ -56,7 +60,11 @@ async function clearCompleted() {
     return alert("Operação cancelada");
   }
   todoStore.todoList.forEach((todo, index) => {
-    if (todo.isChecked && todo.todoUserId === authStore.user.id) {
+    if (
+      todo.isChecked &&
+      todo.todoUserId === authStore.user.id &&
+      (props.todoType === "all" ? true : todo.todoType === props.todoType)
+    ) {
       const operationRes = todoStore.deleteData(todo.id, true);
       if (operationRes) {
         deletedTodos.push(index);

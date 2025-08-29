@@ -21,24 +21,10 @@
   ],
   "todos": [
     {
-      "id": "1756313146710",
-      "todoUserId": "1",
-      "todoText": "Tocar guitarra",
-      "todoType": "hobbies",
-      "isChecked": false
-    },
-    {
       "id": "1756313153205",
       "todoUserId": "1",
       "todoText": "Andar de skate",
       "todoType": "hobbies",
-      "isChecked": false
-    },
-    {
-      "id": "1756313167566",
-      "todoUserId": "1",
-      "todoText": "Concluir todo list",
-      "todoType": "tasks",
       "isChecked": false
     },
     {
@@ -67,20 +53,41 @@
       "todoUserId": "2",
       "todoText": "Passear com a família",
       "todoType": "hobbies",
-      "isChecked": false
+      "isChecked": true
     },
     {
       "id": "1756384094498",
       "todoUserId": "2",
       "todoText": "Perguntar ao GPT sobre o chatbot",
       "todoType": "studies",
-      "isChecked": false
+      "isChecked": true
     },
     {
       "id": "1756384144771",
       "todoUserId": "2",
       "todoText": "Passar tarefas pro Davi",
       "todoType": "tasks",
+      "isChecked": true
+    },
+    {
+      "id": "1756385329806",
+      "todoUserId": "1",
+      "todoText": "Finalizar a todo list",
+      "todoType": "tasks",
+      "isChecked": true
+    },
+    {
+      "id": "1756385781523",
+      "todoUserId": "1",
+      "todoText": "Tocar guitarra",
+      "todoType": "hobbies",
+      "isChecked": true
+    },
+    {
+      "id": "1756385851196",
+      "todoUserId": "2",
+      "todoText": "Tocar teclado",
+      "todoType": "hobbies",
       "isChecked": false
     }
   ]

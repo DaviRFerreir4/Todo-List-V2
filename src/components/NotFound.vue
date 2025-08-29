@@ -16,6 +16,7 @@ const authStore = useAuthStore();
 
 <style scoped>
 h2 {
-  margin-bottom: 1rem;
+  margin-block: 2rem 1rem;
+  text-align: center;
 }
 </style>

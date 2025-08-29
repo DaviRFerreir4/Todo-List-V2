@@ -46,4 +46,8 @@ async function addTodo(value = "") {
 img {
   cursor: pointer;
 }
+
+.new-todo-wrapper {
+  margin-top: 0.5rem;
+}
 </style>

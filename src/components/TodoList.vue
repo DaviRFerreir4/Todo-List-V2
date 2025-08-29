@@ -2,7 +2,6 @@
   <div class="grid gap-.5">
     <label for="show-todo-type">Escolha o tipo do todo</label>
     <select name="show-todo-type" id="show-todo-type" v-model="showTodoType">
-      <option value="" selected disabled hidden>Escolha:</option>
       <option value="all">Todos tipos</option>
       <option value="hobbies">Hobbies</option>
       <option value="studies">Estudos</option>
@@ -119,7 +118,7 @@ import TodoFeatures from "./TodoFeatures.vue";
 
 const todoStore = useTodoStore();
 const authStore = useAuthStore();
-const showTodoType = ref("");
+const showTodoType = ref("all");
 
 onMounted(async () => {
   const data = await todoStore.getData();
@@ -134,6 +133,12 @@ onUnmounted(() => {
 </script>
 
 <style scoped>
+.lists-container {
+  height: 10rem;
+  overflow-y: scroll;
+  scrollbar-color: var(--font-color) transparent;
+}
+
 ul {
   list-style: none;
 }
