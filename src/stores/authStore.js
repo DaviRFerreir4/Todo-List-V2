@@ -24,16 +24,27 @@ export const useAuthStore = defineStore("authStore", () => {
     return userData;
   }
 
+  function setCookie(name, value, daysToLive) {
+    const date = new Date();
+    date.setTime(date.getTime() + daysToLive * 24 * 60 * 60 * 1000);
+    let expires = "expires=" + date.toUTCString();
+    document.cookie = `${name}=${value}; ${expires}; path=/`;
+  }
+
+  function deleteCookie(name) {
+    setCookie(name, null, null);
+  }
+
   function login() {
     isLoggedIn.value = true;
-    localStorage.setItem("user_id", user.id);
-    localStorage.setItem("is_logged_in", isLoggedIn.value.toString());
+    setCookie("user_id", user.id, 10);
+    setCookie("is_logged_in", isLoggedIn.value.toString(), 10);
   }
 
   function logout() {
     isLoggedIn.value = false;
-    localStorage.removeItem("user_id");
-    localStorage.removeItem("is_logged_in");
+    deleteCookie("user_id");
+    deleteCookie("is_logged_in");
   }
 
   return { user, isLoggedIn, getUser, getUsername, login, logout };

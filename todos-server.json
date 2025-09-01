@@ -74,7 +74,7 @@
       "todoUserId": "1",
       "todoText": "Finalizar a todo list",
       "todoType": "tasks",
-      "isChecked": true
+      "isChecked": false
     },
     {
       "id": "1756385781523",
@@ -88,6 +88,27 @@
       "todoUserId": "2",
       "todoText": "Tocar teclado",
       "todoType": "hobbies",
+      "isChecked": false
+    },
+    {
+      "id": "1756744116062",
+      "todoUserId": "1",
+      "todoText": "Finalizar o app de todos",
+      "todoType": "tasks",
+      "isChecked": false
+    },
+    {
+      "id": "1756745543038",
+      "todoUserId": "1",
+      "todoText": "Teste",
+      "todoType": "studies",
+      "isChecked": false
+    },
+    {
+      "id": "1756745902030",
+      "todoUserId": "1",
+      "todoText": "Teste111",
+      "todoType": "studies",
       "isChecked": false
     }
   ]

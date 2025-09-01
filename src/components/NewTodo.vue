@@ -15,9 +15,11 @@
 import { ref } from "vue";
 import { useTodoStore } from "@/stores/todoStore";
 import { useAuthStore } from "@/stores/authStore";
+import { useRouter } from "vue-router";
 
 const todoStore = useTodoStore();
 const authStore = useAuthStore();
+const router = useRouter();
 
 const newTodoValue = ref("Teste");
 const newTodoType = ref("");
@@ -39,6 +41,7 @@ async function addTodo(value = "") {
   todoStore.setData(newTodo);
   newTodoValue.value = "";
   newTodoType.value = "";
+  router.push({ name: "list" });
 }
 </script>
 

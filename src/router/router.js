@@ -42,14 +42,24 @@ export const router = createRouter({
 });
 
 router.beforeEach(async (to) => {
+  function getCookie(name) {
+    const cDecoded = decodeURIComponent(document.cookie);
+    const cArray = cDecoded.split("; ");
+    let result = null;
+    cArray.forEach((element) => {
+      if (element.indexOf(name) == 0) {
+        result = element.substring(name.length + 1);
+      }
+    });
+    return result;
+  }
+
   const authStore = useAuthStore();
-  if (
-    authStore.isLoggedIn ||
-    (localStorage.getItem("is_logged_in") && localStorage.getItem("user_id"))
-  ) {
+  if (authStore.isLoggedIn) return true;
+  if (getCookie("is_logged_in") && getCookie("user_id")) {
     const data = await authStore.getUser();
     if (data) {
-      const [userDb] = data.filter((userObj) => userObj.id === localStorage.getItem("user_id"));
+      const [userDb] = data.filter((userObj) => userObj.id === getCookie("user_id"));
       authStore.user.username = userDb.username;
       authStore.user.id = userDb.id;
       authStore.login();

@@ -14,7 +14,7 @@ import { watch } from "vue";
 
 const authStore = useAuthStore();
 const router = useRouter();
-const { idle } = useIdle(1 * 60 * 1000); // 1 min
+const { idle } = useIdle(60 * 1000); // 1 min
 
 function logoutUser() {
   authStore.logout();
